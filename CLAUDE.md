@@ -11,11 +11,7 @@ Topic notes are `Ledger – <Topic>.md`; module notes are `Ledger <file>.md` (e.
 3. When you need the reason behind a design, read the matching topic note: its "Design decisions" section has it.
 
 ### At the end of every session
-Do this before your final reply whenever the session changed files or made a decision. Skip it if the session only read files or answered questions.
-1. **Update the hub's `## Status`.** Keep it short: one bullet per session, newest first, as `- YYYY-MM-DD: what changed`, keeping the last 5, then a final `- Next: …` line. Replace the placeholder line the first time.
-2. **Write a session record** in the vault's `Records/` folder, following the "Session records" rules in the vault's own `CLAUDE.md` (read it first). List the project hub and any notes you changed under "Notes touched".
-3. **Keep the map current.** If files were added, removed or renamed, or a design decision was made or changed, update the matching topic or module notes in `Projects/Expense Tracker Graph/` in the same format as the existing ones, and the hub's lists. Add a note only for a new module or topic, never one per function.
-4. **Follow the vault's rules:** wikilinks by file name, never touch hidden folders or `copilot/`, don't rename, move or delete existing notes unless I ask, and ask before creating a new top-level folder.
+- At the end of a session, delegate to the vault-scribe agent (it updates this project's hub Status, writes the Records/ entry and keeps the graph notes current).
 
 ## About this project
 - `./run.sh` serves the app at http://localhost:5178; `.venv/bin/pytest` runs the tests.
